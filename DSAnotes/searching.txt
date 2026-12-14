@@ -16,4 +16,3 @@ case 1 : key == mid
 case 2 : key > mid
 case 3: key < mid
 
-
