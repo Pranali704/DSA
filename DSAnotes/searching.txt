@@ -1,6 +1,7 @@
 Linear Search :
 Linear Search is a searching technique used to find a particular element in an array or list by checking
 each element one by one, from beginning to end.
+Only implemented on sorted list.
 Time Complexity :
 Case	Time Complexity
 Best Case	O(1) found at first position
